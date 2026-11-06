@@ -1,7 +1,7 @@
 {
   "mcpServers": {
-    "inboxmcp": {
-      "url": "https://inbox-mcp.com/mcp"
+    "pluggzy": {
+      "url": "https://pluggzy.com/mcp"
     }
   }
 }

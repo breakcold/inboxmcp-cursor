@@ -1,14 +1,14 @@
 {
-  "name": "inboxmcp",
+  "name": "pluggzy",
   "version": "0.1.0",
-  "description": "Manage LinkedIn, WhatsApp, Telegram and Instagram messages, research LinkedIn profiles, and prepare user-approved outreach, connection requests, and posts with InboxMCP.",
+  "description": "Manage LinkedIn, WhatsApp, Telegram, Instagram and Facebook messages, research LinkedIn profiles, and prepare user-approved outreach, connection requests, and posts with Pluggzy.",
   "author": {
-    "name": "InboxMCP",
-    "email": "support@inbox-mcp.com"
+    "name": "Pluggzy",
+    "email": "support@pluggzy.com"
   },
-  "homepage": "https://inbox-mcp.com",
+  "homepage": "https://pluggzy.com",
   "repository": "https://github.com/breakcold/inboxmcp-cursor",
   "license": "MIT",
-  "keywords": ["linkedin", "linkedin inbox", "linkedin messages", "inbox", "messaging", "linkedin profile", "profile research", "linkedin outreach", "outreach tool", "connection requests", "mcp", "whatsapp", "telegram", "instagram", "whatsapp messages", "telegram messages", "instagram dms", "unified inbox"],
+  "keywords": ["linkedin", "linkedin inbox", "linkedin messages", "inbox", "messaging", "linkedin profile", "profile research", "linkedin outreach", "outreach tool", "connection requests", "mcp", "whatsapp", "telegram", "instagram", "whatsapp messages", "telegram messages", "instagram dms", "facebook", "facebook messenger", "facebook pages", "unified inbox"],
   "logo": "assets/logo-linkedin.svg"
 }
